@@ -1,0 +1,37 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light High Density Color Theme
+val HighDensityPrimaryLight = Color(0xFF6750A4)
+val HighDensityOnPrimaryLight = Color(0xFFFFFFFF)
+val HighDensityPrimaryContainerLight = Color(0xFFEADDFF)
+val HighDensityOnPrimaryContainerLight = Color(0xFF21005D)
+val HighDensitySecondaryLight = Color(0xFF625B71)
+val HighDensitySecondaryContainerLight = Color(0xFFE8DEF8)
+val HighDensityOnSecondaryContainerLight = Color(0xFF1D192B)
+val HighDensityBackgroundLight = Color(0xFFF3EDF7)
+val HighDensityOnBackgroundLight = Color(0xFF1D1B20)
+val HighDensitySurfaceLight = Color(0xFFF7F2FA)
+val HighDensityOnSurfaceLight = Color(0xFF1D1B20)
+val HighDensitySurfaceVariantLight = Color(0xFFE6E0E9)
+val HighDensityOnSurfaceVariantLight = Color(0xFF49454F)
+val HighDensityOutlineLight = Color(0xFF79747E)
+val HighDensityOutlineVariantLight = Color(0xFFCAC4D0)
+
+// Dark Variant Color Theme (High contrast modern dark purple/gray)
+val HighDensityPrimaryDark = Color(0xFFD0BCFF)
+val HighDensityOnPrimaryDark = Color(0xFF381E72)
+val HighDensityPrimaryContainerDark = Color(0xFF4F378B)
+val HighDensityOnPrimaryContainerDark = Color(0xFFEADDFF)
+val HighDensitySecondaryDark = Color(0xFFCCC2DC)
+val HighDensitySecondaryContainerDark = Color(0xFF4A4458)
+val HighDensityOnSecondaryContainerDark = Color(0xFFE8DEF8)
+val HighDensityBackgroundDark = Color(0xFF141218)
+val HighDensityOnBackgroundDark = Color(0xFFE6E1E5)
+val HighDensitySurfaceDark = Color(0xFF1D1B20)
+val HighDensityOnSurfaceDark = Color(0xFFE6E1E5)
+val HighDensitySurfaceVariantDark = Color(0xFF49454F)
+val HighDensityOnSurfaceVariantDark = Color(0xFFCAC4D0)
+val HighDensityOutlineDark = Color(0xFF938F99)
+val HighDensityOutlineVariantDark = Color(0xFF49454F)

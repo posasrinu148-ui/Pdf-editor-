@@ -1,0 +1,6 @@
+{
+  "name": "PDF Editor",
+  "description": "A modern, Material 3 Android PDF Editor featuring smart page analysis, OCR text detection, direct on-canvas editing, rich text formatting, page thumbnails, zoom/pan/rotate controls, and seamless sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

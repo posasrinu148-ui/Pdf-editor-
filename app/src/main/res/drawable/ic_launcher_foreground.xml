@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background Document Outline / Solid white sheet with corner fold -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,20 C28,17.8 29.8,16 32,16 L62,16 L80,34 L80,88 C80,90.2 78.2,92 76,92 L32,92 C29.8,92 28,90.2 28,88 Z" />
+        
+    <!-- Folded corner overlay styled elegantly in primaryContainer color (#EADDFF) -->
+    <path
+        android:fillColor="#EADDFF"
+        android:pathData="M62,16 L62,34 L80,34 Z" />
+
+    <!-- Edit Lines on Document -->
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M36,32 L54,32 L54,36 L36,36 Z" />
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M36,44 L72,44 L72,48 L36,48 Z" />
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M36,56 L72,56 L72,60 L36,60 Z" />
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M36,68 L58,68 L58,72 L36,72 Z" />
+
+    <!-- Overlaid Edit Pencil Badge in Accent Primary Dark Purple (#21005D) -->
+    <path
+        android:fillColor="#21005D"
+        android:pathData="M64,68 L76,80 L84,72 L72,60 Z" />
+    <path
+        android:fillColor="#EADDFF"
+        android:pathData="M62,66 L64,68 L68,64 L66,62 Z" />
+</vector>
